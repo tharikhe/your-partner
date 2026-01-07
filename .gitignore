@@ -1,0 +1,25 @@
+# Sensitive Data
+data/raw/meenakshi*
+data/raw/*.json
+!data/raw/.keep
+
+# Secrets & Environment
+.env
+.env.local
+.venv
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Large Models & Artifacts
+models/
+*.zip
+*.pt
+*.pth
+*.safetensors
+wandb/
+
+# IDE
+.vscode/
+.idea/
